@@ -1,5 +1,5 @@
 ---
 layout: archive
-title: "归档"
+title: "Archives"
 permalink: /archives/
 ---

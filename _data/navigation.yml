@@ -1,7 +1,8 @@
+# Site chrome is English; post content stays in Chinese.
 # If you want to link only specific pages in your header, add the path to the
 # pages in order as they should show up.
 main:
-  - title: "归档"
+  - title: "Archives"
     url: /archives/
-  - title: "关于"
+  - title: "About"
     url: /about/

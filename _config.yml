@@ -1,11 +1,12 @@
 # Site settings
 title: Coding Hunter
-tagline: AI · 编程语言 · DDD · 微服务
+tagline: AI · Programming Languages · DDD · Microservices
 email: HTNecro@gmail.com
 author: codinghunter
-description: "Coding Hunter 是 codinghunter 的个人博客，记录 AI、编程语言、DDD（领域驱动设计）与微服务的实践与思考。"
+description: "Coding Hunter is the personal blog of codinghunter, sharing practice and thoughts on AI, programming languages, domain-driven design (DDD), and microservices."
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://codinghunter.com" # 必须填写，sitemap / feed / 绝对链接都依赖它
+# 界面文案使用主题自带的英文默认值；这里只标记文章内容的语言。
 lang: zh-CN
 github_username: codinghunter
 
@@ -20,6 +21,9 @@ plugins:
   - jekyll-feed
   - jekyll-paginate
   - jekyll-sitemap
+
+# 固定时区，保证本地与 CI 生成的日期、feed、sitemap 一致
+timezone: Asia/Shanghai
 
 permalink: /:year/:month/:day/:title/
 paginate_path: /posts/:num/
